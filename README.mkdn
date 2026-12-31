@@ -7,15 +7,16 @@ Getting started
 To get started with Android/LineageOS, you'll need to get
 familiar with [Repo](https://source.android.com/source/using-repo.html) and [Version Control with Git](https://source.android.com/source/version-control.html).
 
-To initialize your local repository using the LineageOS trees, use a command like this:
+This is the LineageOS manifest with the repositories for the Samsung GT-S7580 and GT-S7582 (kyleproxx).
+Install git-lfs and run `git lfs install` first. To initialize your local repository, use:
 ```
-repo init -u https://github.com/LineageOS/android.git -b cm-14.1 --git-lfs
+repo init -u https://github.com/Kyleproxx-opensource/android -b cm-14.1 --git-lfs
 ```
 Then to sync up:
 ```
 repo sync
 ```
-Please see the [LineageOS Wiki](https://wiki.lineageos.org/) for building instructions, by device.
+How to build it is described in the README of `device/samsung/kyleproxx`.
 
 
 Submitting patches
