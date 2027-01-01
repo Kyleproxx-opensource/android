@@ -27,6 +27,7 @@
   <project path="vendor/samsung/kyleproxx" name="Kyleproxx-opensource/android_vendor_samsung_kyleproxx" />
   <project path="hardware/broadcom/hawaii" name="Kyleproxx-opensource/android_hardware_broadcom_hawaii" />
   <project path="hardware/broadcom/hawaii-gles" name="Kyleproxx-opensource/android_hardware_broadcom_hawaii-gles" />
+  <project path="hardware/samsung" name="LineageOS/android_hardware_samsung" revision="refs/heads/lineage-20" />
   <project path="prebuilts/gcc/linux-x86/arm/arm-eabi-4.7" name="platform/prebuilts/gcc/linux-x86/arm/arm-eabi-4.7" groups="pdk,linux,arm" clone-depth="1" remote="aosp" revision="refs/tags/android-4.4.4_r2.0.1" />
 
   <!-- AOSP Projects -->
